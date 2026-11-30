@@ -1,5 +1,6 @@
 # Live Oak Denison — production
 User-agent: *
 Allow: /
+Disallow: /draft/
 
 Sitemap: https://liveoakdenison.com/sitemap.xml
