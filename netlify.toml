@@ -309,6 +309,12 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/sherman-grayson-county-durant.html"
+  to = "/sherman-grayson-county-durant"
+  status = 301
+  force = true
+
 # Friendly aliases for people searching the former name
 [[redirects]]
   from = "/stonebrook"
